@@ -1,0 +1,29 @@
+{
+  "name": "Argentina · Beer sales",
+  "hosts": [
+    "apis.datos.gob.ar",
+    "infra.datos.gob.ar"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "ar_beer_sales",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "AR_BEER_DOMESTIC_SALES.csv",
+          "AR_BEER_DOMESTIC_SALES_ANNUAL.csv",
+          "AR_IPI_BEVERAGES.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "AR_BEER_DOMESTIC_SALES.csv",
+        "AR_BEER_DOMESTIC_SALES_ANNUAL.csv",
+        "AR_IPI_BEVERAGES.csv"
+      ]
+    }
+  ]
+}
